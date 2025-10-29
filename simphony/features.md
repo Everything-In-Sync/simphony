@@ -1,0 +1,1 @@
+This file contains the initial build information and prompt that you get from gpt5
